@@ -1,0 +1,559 @@
+{
+  "success": true,
+  "filename": "test_questions.docx",
+  "totalExtracted": 11,
+  "questions": [
+    {
+      "questionIndex": 1,
+      "statement": "MCQ Test Paper — Physics, Chemistry & Mathematics",
+      "text": "MCQ Test Paper — Physics, Chemistry & Mathematics",
+      "options": [],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 20,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Physics   |   Chapter: Laws of Motion   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "chapter": "Laws of Motion   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "difficulty": "Medium",
+      "tags": [],
+      "explanation": "",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.769Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.769Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 2,
+      "statement": "A body of mass 5 kg is moving with velocity v = 3i + 4j m/s. What is the kinetic energy of the body?",
+      "text": "A body of mass 5 kg is moving with velocity v = 3i + 4j m/s. What is the kinetic energy of the body?",
+      "options": [
+        {
+          "text": "body of mass 5 kg is moving with velocity v = 3i + 4j m/s. What is the kinetic energy of the body?",
+          "isCorrect": false
+        },
+        {
+          "text": "12.5 J",
+          "isCorrect": false
+        },
+        {
+          "text": "energy of the body?",
+          "isCorrect": true
+        },
+        {
+          "text": "50 J",
+          "isCorrect": false
+        }
+      ],
+      "answer": "C",
+      "correctAnswer": "C",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Physics   |   Chapter: Gravitation   |   Difficulty: Hard   |   Marks: 2   |   Negative Marks: 0.66",
+      "chapter": "Gravitation   |   Difficulty: Hard   |   Marks: 2   |   Negative Marks: 0.66",
+      "difficulty": "Hard",
+      "tags": [
+        "kinetic energy",
+        "vectors"
+      ],
+      "explanation": "KE = (1/2)mv^2 = (1/2)(5)(3^2 + 4^2) = (1/2)(5)(25) = 62.5 J",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.770Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.770Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 3,
+      "statement": "The escape velocity from the surface of Earth is v_e = sqrt(2gR). If radius of Earth doubles but mass remains same, the new escape velocity will be:",
+      "text": "The escape velocity from the surface of Earth is v_e = sqrt(2gR). If radius of Earth doubles but mass remains same, the new escape velocity will be:",
+      "options": [
+        {
+          "text": "v_e / sqrt(2)",
+          "isCorrect": true
+        },
+        {
+          "text": "v_e * sqrt(2)",
+          "isCorrect": false
+        },
+        {
+          "text": "v_e / 2",
+          "isCorrect": false
+        },
+        {
+          "text": "2 * v_e",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "negativeMarking": -0.33,
+      "subject": "Physics   |   Chapter: Current Electricity   |   Difficulty: Easy   |   Marks: 1   |   Negative Marks: 0.33",
+      "chapter": "Current Electricity   |   Difficulty: Easy   |   Marks: 1   |   Negative Marks: 0.33",
+      "difficulty": "Easy",
+      "tags": [
+        "escape velocity",
+        "gravitation"
+      ],
+      "explanation": "v_e = sqrt(2GM/R). If R doubles, v_e becomes sqrt(2GM/2R) = v_e / sqrt(2)",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 4,
+      "statement": "In a circuit, resistors R1 = 4 ohm and R2 = 6 ohm are connected in parallel across 12V battery. The total current drawn from battery is:",
+      "text": "In a circuit, resistors R1 = 4 ohm and R2 = 6 ohm are connected in parallel across 12V battery. The total current drawn from battery is:",
+      "options": [
+        {
+          "text": "circuit, resistors R1 = 4 ohm and R2 = 6 ohm are connected in parallel across 12V battery. The total current drawn from battery is:",
+          "isCorrect": false
+        },
+        {
+          "text": "2 A",
+          "isCorrect": false
+        },
+        {
+          "text": "5 A",
+          "isCorrect": true
+        },
+        {
+          "text": "R2 = 6 ohm are connected in parallel across 12V battery. The total current drawn from battery is:",
+          "isCorrect": false
+        }
+      ],
+      "answer": "C",
+      "correctAnswer": "C",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Chemistry   |   Chapter: Atomic Structure   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "chapter": "Atomic Structure   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "difficulty": "Medium",
+      "tags": [
+        "parallel circuit",
+        "ohms law"
+      ],
+      "explanation": "I = V/R1 + V/R2 = 12/4 + 12/6 = 3 + 2 = 5 A",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 5,
+      "statement": "The de Broglie wavelength of an electron moving with velocity v = 2 x 10^6 m/s is (h = 6.626 x 10^-34 Js, m_e = 9.1 x 10^-31 kg):",
+      "text": "The de Broglie wavelength of an electron moving with velocity v = 2 x 10^6 m/s is (h = 6.626 x 10^-34 Js, m_e = 9.1 x 10^-31 kg):",
+      "options": [
+        {
+          "text": "3.64 x 10^-10 m",
+          "isCorrect": true
+        },
+        {
+          "text": "2.64 x 10^-10 m",
+          "isCorrect": false
+        },
+        {
+          "text": "1.64 x 10^-10 m",
+          "isCorrect": false
+        },
+        {
+          "text": "4.64 x 10^-10 m",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Chemistry   |   Chapter: Chemical Equilibrium   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "chapter": "Chemical Equilibrium   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "difficulty": "Medium",
+      "tags": [
+        "de broglie",
+        "wave nature"
+      ],
+      "explanation": "lambda = h / (mv) = 6.626e-34 / (9.1e-31 x 2e6) = 3.64 x 10^-10 m",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 6,
+      "statement": "For the reaction N2(g) + 3H2(g) <=> 2NH3(g), if Kp = 1.6 x 10^-4 atm^-2 at 400°C. What happens when pressure is increased at constant temperature?",
+      "text": "For the reaction N2(g) + 3H2(g) <=> 2NH3(g), if Kp = 1.6 x 10^-4 atm^-2 at 400°C. What happens when pressure is increased at constant temperature?",
+      "options": [
+        {
+          "text": "Equilibrium shifts left",
+          "isCorrect": false
+        },
+        {
+          "text": "Equilibrium shifts right towards NH3",
+          "isCorrect": true
+        },
+        {
+          "text": "What happens when pressure is increased at constant temperature?",
+          "isCorrect": false
+        },
+        {
+          "text": "at constant temperature?",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 3,
+      "negativeMarks": 1,
+      "negativeMarking": -1,
+      "subject": "Chemistry   |   Chapter: Electrochemistry   |   Difficulty: Hard   |   Marks: 3   |   Negative Marks: 1",
+      "chapter": "Electrochemistry   |   Difficulty: Hard   |   Marks: 3   |   Negative Marks: 1",
+      "difficulty": "Hard",
+      "tags": [
+        "le chatelier",
+        "equilibrium shift"
+      ],
+      "explanation": "Increasing pressure shifts equilibrium towards side with fewer moles of gas. Product side has 2 moles vs 4 moles reactant side, so shifts right.",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 7,
+      "statement": "The standard EMF of cell Zn | Zn^2+ || Cu^2+ | Cu is 1.10 V. Using Nernst equation, EMF at 25 degC when [Zn^2+] = 0.1 M and [Cu^2+] = 0.01 M is: (R=8.314, T=298 K, F=96500 C)",
+      "text": "The standard EMF of cell Zn | Zn^2+ || Cu^2+ | Cu is 1.10 V. Using Nernst equation, EMF at 25 degC when [Zn^2+] = 0.1 M and [Cu^2+] = 0.01 M is: (R=8.314, T=298 K, F=96500 C)",
+      "options": [
+        {
+          "text": "1.04 V",
+          "isCorrect": true
+        },
+        {
+          "text": "1.10 V",
+          "isCorrect": false
+        },
+        {
+          "text": "when [Zn^2+] = 0.1 M and [Cu^2+] = 0.01 M is: (R=8.314, T=298 K, F=96500 C)",
+          "isCorrect": false
+        },
+        {
+          "text": "EMF of cell Zn | Zn^2+ || Cu^2+ | Cu is 1.10 V. Using Nernst equation, EMF at 25 degC when [Zn^2+] = 0.1 M and [Cu^2+] = 0.01 M is: (R=8.314, T=298 K, F=96500 C)",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Mathematics   |   Chapter: Integral Calculus   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "chapter": "Integral Calculus   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "difficulty": "Medium",
+      "tags": [
+        "nernst equation",
+        "emf"
+      ],
+      "explanation": "E = E0 - (0.0592/n) log([Zn2+]/[Cu2+]) = 1.10 - (0.0592/2) log(0.1/0.01) = 1.10 - 0.0296 x 1 = 1.04 V (approx)",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 8,
+      "statement": "The value of the definite integral: Integral from 0 to pi of (x * sin(x)) dx is:",
+      "text": "The value of the definite integral: Integral from 0 to pi of (x * sin(x)) dx is:",
+      "options": [
+        {
+          "text": "pi",
+          "isCorrect": true
+        },
+        {
+          "text": "2pi",
+          "isCorrect": false
+        },
+        {
+          "text": "0",
+          "isCorrect": false
+        },
+        {
+          "text": "pi/2",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Mathematics   |   Chapter: Matrices and Determinants   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "chapter": "Matrices and Determinants   |   Difficulty: Medium   |   Marks: 2   |   Negative Marks: 0.66",
+      "difficulty": "Medium",
+      "tags": [
+        "integration by parts",
+        "definite integral"
+      ],
+      "explanation": "Using integration by parts: Let u=x, dv=sin(x)dx. Then du=dx, v=-cos(x). Result = [-x cos(x)]_0^pi + integral cos(x)dx = pi + [sin(x)]_0^pi = pi + 0 = pi",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 9,
+      "statement": "If A = [[2, 3], [1, 4]] and B = [[1, 0], [2, 1]], then det(AB) is equal to:",
+      "text": "If A = [[2, 3], [1, 4]] and B = [[1, 0], [2, 1]], then det(AB) is equal to:",
+      "options": [
+        {
+          "text": "= [[2, 3], [1, 4]] and B = [[1, 0], [2, 1]], then det(AB) is equal to:",
+          "isCorrect": true
+        },
+        {
+          "text": "= [[1, 0], [2, 1]], then det(AB) is equal to:",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "B = [[1, 0], [2, 1]], then det(AB) is equal to:",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "negativeMarking": -0.33,
+      "subject": "Mathematics   |   Chapter: Probability   |   Difficulty: Easy   |   Marks: 1   |   Negative Marks: 0.33",
+      "chapter": "Probability   |   Difficulty: Easy   |   Marks: 1   |   Negative Marks: 0.33",
+      "difficulty": "Easy",
+      "tags": [
+        "determinant",
+        "matrix multiplication"
+      ],
+      "explanation": "det(AB) = det(A) x det(B). det(A) = (2x4)-(3x1) = 5. det(B) = (1x1)-(0x2) = 1. det(AB) = 5 x 1 = 5",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 10,
+      "statement": "Two dice are thrown simultaneously. The probability that the sum of numbers appearing on them is a prime number is:",
+      "text": "Two dice are thrown simultaneously. The probability that the sum of numbers appearing on them is a prime number is:",
+      "options": [
+        {
+          "text": "prime number is:",
+          "isCorrect": true
+        },
+        {
+          "text": "7/36",
+          "isCorrect": false
+        },
+        {
+          "text": "5/36",
+          "isCorrect": false
+        },
+        {
+          "text": "15/36",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 3,
+      "negativeMarks": 1,
+      "negativeMarking": -1,
+      "subject": "Mathematics   |   Chapter: Differential Equations   |   Difficulty: Hard   |   Marks: 3   |   Negative Marks: 1",
+      "chapter": "Differential Equations   |   Difficulty: Hard   |   Marks: 3   |   Negative Marks: 1",
+      "difficulty": "Hard",
+      "tags": [
+        "probability",
+        "dice"
+      ],
+      "explanation": "Prime sums possible: 2(1 way), 3(2 ways), 5(4 ways), 7(6 ways), 11(2 ways) = 15 ways. P = 15/36 = 5/12",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 11,
+      "statement": "The general solution of the differential equation dy/dx + y*tan(x) = sec(x) is:",
+      "text": "The general solution of the differential equation dy/dx + y*tan(x) = sec(x) is:",
+      "options": [
+        {
+          "text": "y = sin(x) + C*cos(x)",
+          "isCorrect": true
+        },
+        {
+          "text": "y = cos(x) + C*sin(x)",
+          "isCorrect": false
+        },
+        {
+          "text": "y = tan(x) + C*sec(x)",
+          "isCorrect": false
+        },
+        {
+          "text": "y = sec(x) + C*tan(x)",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "negativeMarking": 0,
+      "subject": "",
+      "chapter": "",
+      "difficulty": "Medium",
+      "tags": [
+        "linear ode",
+        "integrating factor"
+      ],
+      "explanation": "IF = e^(integral tan(x)dx) = e^(ln|sec(x)|) = sec(x). Multiply both sides: d/dx(y*sec(x)) = sec^2(x). Integrate: y*sec(x) = tan(x) + C. So y = sin(x) + C*cos(x)",
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T05:09:03.771Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    }
+  ]
+}

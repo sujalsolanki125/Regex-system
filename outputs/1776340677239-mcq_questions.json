@@ -1,0 +1,578 @@
+{
+  "success": true,
+  "filename": "mcq_questions.xlsx",
+  "totalExtracted": 10,
+  "questions": [
+    {
+      "rowIndex": 2,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "A particle moves with velocity v = 2i + 3j m/s. What is its speed?",
+      "text": "A particle moves with velocity v = 2i + 3j m/s. What is its speed?",
+      "options": [
+        {
+          "text": "5 m/s",
+          "isCorrect": false
+        },
+        {
+          "text": "√13 m/s",
+          "isCorrect": true
+        },
+        {
+          "text": "13 m/s",
+          "isCorrect": false
+        },
+        {
+          "text": "√5 m/s",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarking": -0.5,
+      "subject": "Physics",
+      "chapter": "Vectors",
+      "difficulty": "Easy",
+      "tags": [
+        "velocity",
+        "vectors"
+      ],
+      "explanation": "Speed = √(2^2 + 3^2) = √13",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": 2024,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.237Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.237Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 3,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "What is the value of \\(\\int_0^1 x^2 dx\\)?",
+      "text": "What is the value of \\(\\int_0^1 x^2 dx\\)?",
+      "options": [
+        {
+          "text": "1/2",
+          "isCorrect": false
+        },
+        {
+          "text": "1/3",
+          "isCorrect": true
+        },
+        {
+          "text": "1/4",
+          "isCorrect": false
+        },
+        {
+          "text": "2/3",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarking": -0.5,
+      "subject": "Mathematics",
+      "chapter": "Integration",
+      "difficulty": "Easy",
+      "tags": [
+        "integration"
+      ],
+      "explanation": "\\int x^2 dx = x^3/3 ⇒ [0,1] = 1/3",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": 2023,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 4,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "The molar mass of CO2 is:",
+      "text": "The molar mass of CO2 is:",
+      "options": [
+        {
+          "text": "28 g/mol",
+          "isCorrect": false
+        },
+        {
+          "text": "32 g/mol",
+          "isCorrect": false
+        },
+        {
+          "text": "44 g/mol",
+          "isCorrect": true
+        },
+        {
+          "text": "16 g/mol",
+          "isCorrect": false
+        }
+      ],
+      "answer": "C",
+      "correctAnswer": "C",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "negativeMarking": -0.25,
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "difficulty": "Easy",
+      "tags": [
+        "molar mass"
+      ],
+      "explanation": "C=12, O=16 ⇒ 12+32=44",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": true,
+      "year": 2022,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 5,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "If force F = 10 N acts on mass m = 2 kg, acceleration is?",
+      "text": "If force F = 10 N acts on mass m = 2 kg, acceleration is?",
+      "options": [
+        {
+          "text": "2 m/s^2",
+          "isCorrect": false
+        },
+        {
+          "text": "5 m/s^2",
+          "isCorrect": true
+        },
+        {
+          "text": "10 m/s^2",
+          "isCorrect": false
+        },
+        {
+          "text": "20 m/s^2",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarking": -0.5,
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "difficulty": "Easy",
+      "tags": [
+        "newton law"
+      ],
+      "explanation": "a = F/m = 10/2 = 5",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": 2024,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 6,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "Solve \\(x^2 - 5x + 6 = 0\\)",
+      "text": "Solve \\(x^2 - 5x + 6 = 0\\)",
+      "options": [
+        {
+          "text": "x=2,3",
+          "isCorrect": true
+        },
+        {
+          "text": "x=1,6",
+          "isCorrect": false
+        },
+        {
+          "text": "x=−2,−3",
+          "isCorrect": false
+        },
+        {
+          "text": "x=0,6",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarking": -0.5,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "difficulty": "Easy",
+      "tags": [
+        "quadratic"
+      ],
+      "explanation": "(x-2)(x-3)=0",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": true,
+      "year": 2023,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 7,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "pH of neutral solution at 25°C is:",
+      "text": "pH of neutral solution at 25°C is:",
+      "options": [
+        {
+          "text": "0",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": true
+        },
+        {
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "negativeMarking": -0.25,
+      "subject": "Chemistry",
+      "chapter": "pH",
+      "difficulty": "Easy",
+      "tags": [
+        "ph scale"
+      ],
+      "explanation": "Neutral pH = 7",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": true,
+      "year": 2022,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 8,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "Work done when force and displacement are perpendicular:",
+      "text": "Work done when force and displacement are perpendicular:",
+      "options": [
+        {
+          "text": "Maximum",
+          "isCorrect": false
+        },
+        {
+          "text": "Zero",
+          "isCorrect": true
+        },
+        {
+          "text": "Negative",
+          "isCorrect": false
+        },
+        {
+          "text": "Infinite",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Physics",
+      "chapter": "Work Energy",
+      "difficulty": "Medium",
+      "tags": [
+        "work"
+      ],
+      "explanation": "W = Fd cos90 = 0",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": 2024,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 9,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "Derivative of \\(\\sin x\\) is:",
+      "text": "Derivative of \\(\\sin x\\) is:",
+      "options": [
+        {
+          "text": "cos x",
+          "isCorrect": true
+        },
+        {
+          "text": "-cos x",
+          "isCorrect": false
+        },
+        {
+          "text": "-sin x",
+          "isCorrect": false
+        },
+        {
+          "text": "tan x",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarking": -0.5,
+      "subject": "Mathematics",
+      "chapter": "Derivatives",
+      "difficulty": "Easy",
+      "tags": [
+        "derivative"
+      ],
+      "explanation": "d/dx(sin x)=cos x",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": true,
+      "year": 2023,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 10,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "Avogadro number is:",
+      "text": "Avogadro number is:",
+      "options": [
+        {
+          "text": "6.022×10^23",
+          "isCorrect": true
+        },
+        {
+          "text": "3.011×10^23",
+          "isCorrect": false
+        },
+        {
+          "text": "1.66×10^-27",
+          "isCorrect": false
+        },
+        {
+          "text": "9.8",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "negativeMarking": -0.25,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "difficulty": "Easy",
+      "tags": [
+        "avogadro"
+      ],
+      "explanation": "Standard constant",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": true,
+      "year": 2022,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "rowIndex": 11,
+      "sheet": "Sheet1",
+      "questionNumber": null,
+      "statement": "Kinetic energy formula is:",
+      "text": "Kinetic energy formula is:",
+      "options": [
+        {
+          "text": "mv",
+          "isCorrect": false
+        },
+        {
+          "text": "1/2 mv^2",
+          "isCorrect": true
+        },
+        {
+          "text": "mgh",
+          "isCorrect": false
+        },
+        {
+          "text": "Fv",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarking": -0.5,
+      "subject": "Physics",
+      "chapter": "Energy",
+      "difficulty": "Easy",
+      "tags": [
+        "energy"
+      ],
+      "explanation": "KE = 1/2 mv^2",
+      "parseWarnings": [
+        "Low option count detected",
+        "Detected answer letter has no matching option"
+      ],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": 2024,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T11:57:57.238Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    }
+  ]
+}

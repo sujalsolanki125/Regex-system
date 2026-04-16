@@ -1,0 +1,547 @@
+{
+  "success": true,
+  "filename": "MCQ_Test_Paper_BW.docx",
+  "totalExtracted": 10,
+  "questions": [
+    {
+      "questionIndex": 1,
+      "questionNumber": 1,
+      "statement": "A body of mass 2 kg is moving with velocity 3 m/s. What is its kinetic energy?",
+      "text": "A body of mass 2 kg is moving with velocity 3 m/s. What is its kinetic energy?",
+      "options": [
+        {
+          "text": "6 J",
+          "isCorrect": false
+        },
+        {
+          "text": "18 J",
+          "isCorrect": false
+        },
+        {
+          "text": "9 J",
+          "isCorrect": true
+        },
+        {
+          "text": "12 J",
+          "isCorrect": false
+        }
+      ],
+      "answer": "C",
+      "correctAnswer": "C",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Physics",
+      "chapter": "Work, Energy & Power",
+      "difficulty": "Easy",
+      "tags": [
+        "kinetic energy",
+        "work"
+      ],
+      "explanation": "KE = (1/2) x 2 x 3^2 = (1/2) x 2 x 9 = 9 J",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 2,
+      "questionNumber": 2,
+      "statement": "A projectile is launched at 45 degrees with initial speed u. The maximum horizontal range R is:",
+      "text": "A projectile is launched at 45 degrees with initial speed u. The maximum horizontal range R is:",
+      "options": [
+        {
+          "text": "R = u^2/g",
+          "isCorrect": true
+        },
+        {
+          "text": "R = 2u^2/g",
+          "isCorrect": false
+        },
+        {
+          "text": "R = u^2/2g",
+          "isCorrect": false
+        },
+        {
+          "text": "R = u^2/4g",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Physics",
+      "chapter": "Projectile Motion",
+      "difficulty": "Medium",
+      "tags": [
+        "projectile",
+        "range"
+      ],
+      "explanation": "At theta = 45 deg, sin(90 deg) = 1, so R = u^2 * 1 / g = u^2/g",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 3,
+      "questionNumber": 3,
+      "statement": "A wire of resistance R is stretched to double its original length. Volume remains constant. Its new resistance is:",
+      "text": "A wire of resistance R is stretched to double its original length. Volume remains constant. Its new resistance is:",
+      "options": [
+        {
+          "text": "R/4",
+          "isCorrect": false
+        },
+        {
+          "text": "2R",
+          "isCorrect": false
+        },
+        {
+          "text": "R/2",
+          "isCorrect": false
+        },
+        {
+          "text": "4R",
+          "isCorrect": true
+        }
+      ],
+      "answer": "D",
+      "correctAnswer": "D",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Physics",
+      "chapter": "Current Electricity",
+      "difficulty": "Medium",
+      "tags": [
+        "resistance",
+        "stretching"
+      ],
+      "explanation": "Resistance R is proportional to L^2/V. Doubling L with constant volume V gives R_new = 4R.",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 4,
+      "questionNumber": 4,
+      "statement": "The de Broglie wavelength of a particle with momentum p is:",
+      "text": "The de Broglie wavelength of a particle with momentum p is:",
+      "options": [
+        {
+          "text": "lambda = hp",
+          "isCorrect": false
+        },
+        {
+          "text": "lambda = h/p",
+          "isCorrect": true
+        },
+        {
+          "text": "lambda = p/h",
+          "isCorrect": false
+        },
+        {
+          "text": "lambda = h/p^2",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Physics",
+      "chapter": "Dual Nature of Matter",
+      "difficulty": "Easy",
+      "tags": [
+        "de broglie",
+        "wave-particle"
+      ],
+      "explanation": "de Broglie relation: lambda = h/p, where h is Planck's constant (6.626 x 10^-34 J.s).",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 5,
+      "questionNumber": 5,
+      "statement": "The number of moles of oxygen atoms in 1 mole of H2SO4 is:",
+      "text": "The number of moles of oxygen atoms in 1 mole of H2SO4 is:",
+      "options": [
+        {
+          "text": "1",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": true
+        }
+      ],
+      "answer": "D",
+      "correctAnswer": "D",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "difficulty": "Easy",
+      "tags": [
+        "stoichiometry",
+        "mole"
+      ],
+      "explanation": "H2SO4 has 4 oxygen atoms per molecule. Therefore 1 mole of H2SO4 contains 4 moles of O atoms.",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 6,
+      "questionNumber": 6,
+      "statement": "For a first-order reaction, the half-life (t_1/2) in terms of rate constant k is:",
+      "text": "For a first-order reaction, the half-life (t_1/2) in terms of rate constant k is:",
+      "options": [
+        {
+          "text": "t_1/2 = k/0.693",
+          "isCorrect": false
+        },
+        {
+          "text": "t_1/2 = 0.693/k",
+          "isCorrect": true
+        },
+        {
+          "text": "t_1/2 = 1/k",
+          "isCorrect": false
+        },
+        {
+          "text": "t_1/2 = 2k/0.693",
+          "isCorrect": false
+        }
+      ],
+      "answer": "B",
+      "correctAnswer": "B",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "difficulty": "Medium",
+      "tags": [
+        "half-life",
+        "first-order"
+      ],
+      "explanation": "For a first-order reaction: t_1/2 = ln(2)/k = 0.693/k. This is independent of initial concentration.",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 7,
+      "questionNumber": 7,
+      "statement": "The hybridisation of the carbon atom in CO2 (O=C=O) is:",
+      "text": "The hybridisation of the carbon atom in CO2 (O=C=O) is:",
+      "options": [
+        {
+          "text": "sp^3",
+          "isCorrect": false
+        },
+        {
+          "text": "sp^2",
+          "isCorrect": false
+        },
+        {
+          "text": "sp",
+          "isCorrect": true
+        },
+        {
+          "text": "dsp^2",
+          "isCorrect": false
+        }
+      ],
+      "answer": "C",
+      "correctAnswer": "C",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "difficulty": "Easy",
+      "tags": [
+        "hybridisation",
+        "vsepr"
+      ],
+      "explanation": "CO2 is linear. Carbon forms 2 double bonds with no lone pairs, giving sp hybridisation.",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 8,
+      "questionNumber": 8,
+      "statement": "If f(x) = x^3 - 3x^2 + 2, then the value of f'(x) at x = 2 is:",
+      "text": "If f(x) = x^3 - 3x^2 + 2, then the value of f'(x) at x = 2 is:",
+      "options": [
+        {
+          "text": "0",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "-6",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Maths",
+      "chapter": "Differentiation",
+      "difficulty": "Medium",
+      "tags": [
+        "derivatives",
+        "calculus"
+      ],
+      "explanation": "f'(x) = 3x^2 - 6x. At x = 2: f'(2) = 3(4) - 6(2) = 12 - 12 = 0.",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 9,
+      "questionNumber": 9,
+      "statement": "The sum of an infinite geometric series with first term 'a' and common ratio |r| < 1 is:",
+      "text": "The sum of an infinite geometric series with first term 'a' and common ratio |r| < 1 is:",
+      "options": [
+        {
+          "text": "S = a(1-r)",
+          "isCorrect": false
+        },
+        {
+          "text": "S = a/r",
+          "isCorrect": false
+        },
+        {
+          "text": "S = a/(1-r)",
+          "isCorrect": true
+        },
+        {
+          "text": "S = ar/(1-r)",
+          "isCorrect": false
+        }
+      ],
+      "answer": "C",
+      "correctAnswer": "C",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Maths",
+      "chapter": "Sequences & Series",
+      "difficulty": "Easy",
+      "tags": [
+        "geometric series",
+        "infinite sum"
+      ],
+      "explanation": "For |r| < 1, S_infinity = a/(1-r). The series converges as each term becomes progressively smaller.",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    },
+    {
+      "questionIndex": 10,
+      "questionNumber": 10,
+      "statement": "The number of distinct ways to arrange the letters of the word MISSISSIPPI is:",
+      "text": "The number of distinct ways to arrange the letters of the word MISSISSIPPI is:",
+      "options": [
+        {
+          "text": "34,650",
+          "isCorrect": true
+        },
+        {
+          "text": "11!",
+          "isCorrect": false
+        },
+        {
+          "text": "5,040",
+          "isCorrect": false
+        },
+        {
+          "text": "1,663,200",
+          "isCorrect": false
+        }
+      ],
+      "answer": "A",
+      "correctAnswer": "A",
+      "questionType": "MCQ",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "negativeMarking": -0.66,
+      "subject": "Maths",
+      "chapter": "Permutations & Combinations",
+      "difficulty": "Hard",
+      "tags": [
+        "permutations",
+        "arrangement"
+      ],
+      "explanation": "MISSISSIPPI has 11 letters: M x1, I x4, S x4, P x2. Count = 11! / (1! x 4! x 4! x 2!) = 34,650.",
+      "parseWarnings": [],
+      "status": "published",
+      "isPublished": true,
+      "isPYQ": false,
+      "year": null,
+      "tolerance": 0.01,
+      "createdAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "updatedAt": {
+        "$date": "2026-04-16T10:43:38.981Z"
+      },
+      "__v": 0,
+      "allowInPractice": true,
+      "availability": "both"
+    }
+  ]
+}

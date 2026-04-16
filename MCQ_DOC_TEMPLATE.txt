@@ -1,0 +1,48 @@
+MCQ DOCUMENT TEMPLATE (Parser-Friendly)
+
+Use this structure exactly for best extraction accuracy.
+
+Q1. A body of mass 5 kg is moving with velocity v = 3i + 4j m/s. What is the kinetic energy of the body?
+A) 25 J
+B) 12.5 J
+C) 62.5 J
+D) 50 J
+Ans: C
+Explanation: KE = (1/2)mv^2 = (1/2)(5)(3^2 + 4^2) = 62.5 J
+Subject: Physics | Chapter: Laws of Motion | Difficulty: Medium | Marks: 2 | Negative Marks: 0.66
+Tags: kinetic energy, vectors
+Year: 2024
+PYQ: No
+
+Q2. The escape velocity from the surface of Earth is ve = sqrt(2gR). If radius of Earth doubles but mass remains same, the new escape velocity will be:
+A) ve / sqrt(2)
+B) ve * sqrt(2)
+C) ve / 2
+D) 2 * ve
+Ans: A
+Explanation: ve = sqrt(2GM/R). If R doubles, ve becomes ve / sqrt(2).
+Subject: Physics | Chapter: Gravitation | Difficulty: Hard | Marks: 2 | Negative Marks: 0.66
+Tags: escape velocity, gravitation
+Year: 2023
+PYQ: Yes
+
+Q3. In a circuit, resistors R1 = 4 ohm and R2 = 6 ohm are connected in parallel across 12V battery. The total current drawn from battery is:
+A) 1 A
+B) 2 A
+C) 5 A
+D) 3 A
+Ans: C
+Explanation: I = V/R1 + V/R2 = 12/4 + 12/6 = 5 A.
+Subject: Physics | Chapter: Current Electricity | Difficulty: Easy | Marks: 1 | Negative Marks: 0.33
+Tags: parallel circuit, ohms law
+Year: 2022
+PYQ: No
+
+Formatting Rules:
+1. Start each question with Q-number line (Q1., Q2., Q3., ...).
+2. Keep options on separate lines using A), B), C), D) or (A), (B), (C), (D).
+3. Keep answer in one line: Ans: A/B/C/D.
+4. Keep metadata in same question block.
+5. Use Difficulty only as Easy, Medium, or Hard.
+6. Do not merge options into paragraph text.
+7. Keep one blank line between question blocks.
